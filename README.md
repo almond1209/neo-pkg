@@ -14,3 +14,6 @@ the quick brown fox jumped over the lazy dog
 
 # Why i made this?
 purely for... *fun*
+
+# What this things does?
+pushes packages from the AUR (**A**rch **U**ser **R**epository)
